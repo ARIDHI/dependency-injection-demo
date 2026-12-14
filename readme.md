@@ -1,18 +1,12 @@
 ## Architecture 
 
-dependency-injection-demo/
-├── services/
-├── pages/
-├── interfaces/
-├── specs/
-├── test-data/
-├── wdio.conf.ts
-└── tsconfig.json
+![alt text](architecture.png)
 
 ## Framework
-![alt text](image.png)
+![alt text](framework.png)
 
 ## Context 
+
 La Dependency Injection (DI) est particulièrement utile dans les frameworks QA Automation de taille moyenne à grande, lorsqu'on veut réduire le couplage entre les composants et faciliter leur évolution.
 
 Voici les principaux contextes dans lesquels tu peux l'utiliser.
